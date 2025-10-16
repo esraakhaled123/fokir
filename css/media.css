@@ -1,0 +1,297 @@
+@media screen and (min-width: 768px) {
+ 
+    .home_contect h1{
+        font-size: 50px;
+    } 
+    .home_contect h3 ,.home_contect h4{
+        font-size:18px ;
+      
+    
+    }
+    .about_img {
+        width:50%;
+        vertical-align: middle;
+       
+    }
+
+    .container_about{
+        width: 90%;
+    }
+
+    .about_info{
+        width: 50%;
+        vertical-align: middle;
+        padding: 5px;
+       
+    }
+
+    .about_info ul li {
+    
+      
+        width: 100%;
+     
+    
+}
+ 
+.item1 {
+    width: 50%;
+   
+}
+.head_page h2{
+    margin-bottom: 10px;
+    font-size: 30px;
+}
+
+/* porto */
+.item2{
+    width: 50%;
+}
+
+.container_serv{
+    width: 90%;
+}
+/* porto */
+
+
+
+/* infooo */
+.info .icons{
+    width: 25%;
+   
+}
+/* infoo */
+
+
+
+/* feedback */
+
+.container_fed {
+    width: 95%;
+}
+
+.feedback_image{
+    width: 20%;
+    float: left;
+    position: absolute;
+    z-index: 2;
+   
+}
+.feedback_info{
+    float: right;
+    width: 80%;
+    padding-left: 30px;
+}
+
+
+.feedback_border{
+   
+    border-left: 120px  solid #FF305B;
+    border-right: 120px solid transparent;
+    border-top: 120px solid #FF305B;
+    border-bottom: 120px solid transparent;
+   
+}
+
+/* feedback */
+
+
+
+/* blog */
+
+.blog_item{
+   
+    
+    width: 100%;
+ 
+}
+
+.container_blog{
+    width: 60%;
+    
+}
+
+
+/* contact */
+
+.container_cont{
+    width: 80%;
+}
+.floright{
+    
+    width:48%;
+    
+   
+     }
+   
+     .flolleft{
+      
+       width: 49%;
+   
+     }
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+@media screen and (min-width: 992px) {
+    .home_contect h1{
+        font-size: 70px;
+    } 
+    .home_contect h3 ,.home_contect h4{
+        font-size:24px ;
+      
+    
+    }
+
+    .about_img {
+        width:40%;
+       
+    }
+
+    .about_info{
+        width: 60%;
+        padding-left: 60px;
+        margin-top: 0;
+        
+    }
+    .container_about{
+        width: 80%;
+    }
+    
+    .border{
+        position: relative;
+        border: 10px solid #555555;
+        border-radius: 5px;
+    
+    }
+
+    .about_info h2{
+       
+        font-weight: 600;
+        font-size: 34px;
+    
+    }
+    .image_box{
+        top: 20px;
+        left: 20px;
+       
+    }
+    
+
+    .about_info ul li {
+    
+       
+        width: 40%;
+      
+    }
+/* serv */
+.item1{
+    width: 25%;
+   
+}
+
+.head_page h2{
+    margin-bottom: 10px;
+    font-size: 40px;
+}
+/* srev */
+
+/* porto */
+.item2{
+    width: 33.33%;
+}
+
+.container_serv{
+    width: 90%;
+}
+/* porto */
+/* infooo */
+.info .icons{
+    width: 25%;
+}
+/* infoo */
+
+
+
+
+
+/* feedback */
+
+.container_fed {
+    width: 60%;
+}
+
+.feedback_image{
+    width: 20%;
+    float: left;
+    position: absolute;
+    z-index: 2;
+   
+}
+.feedback_info{
+    float: right;
+    width: 80%;
+}
+
+.feedback_image{
+    position: absolute;
+    z-index: 2;
+}
+
+.feedback {
+    padding: 50px;
+}
+.feedback_border{
+   
+    border-left: 120px  solid #FF305B;
+    border-right: 120px solid transparent;
+    border-top: 120px solid #FF305B;
+    border-bottom: 120px solid transparent;
+   
+}
+
+/* feedback */
+
+
+/* blog */
+
+.blog_item{
+   
+    width: 33.33%;
+   
+    
+}
+
+.container_blog{
+    width: 90%;
+}
+
+
+/* blog */
+
+/* contact */
+
+.container_cont{
+    width: 60%;
+}
+
+
+
+}
